@@ -43,7 +43,7 @@ if (!UUID_BYTES) {
 const SUB_TOKEN = process.env.SUB_TOKEN || '';
 const SUB_HOSTS = (process.env.SUB_HOSTS || '')
   .split(',').map((h) => h.trim()).filter(Boolean);
-const REMARKS = ['美国加利福尼亚机房', '新加坡机房'];
+const REMARKS = ['美国俄勒冈机房', '新加坡机房'];
 const IDLE_TIMEOUT_MS = 5 * 60 * 1000;
 
 function tokenOk(given) {
